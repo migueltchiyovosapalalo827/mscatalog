@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php" colors="true">
+    <testsuites>
+        <testsuite name="Feature">
+            <directory suffix="Test.php">./tests</directory>
+        </testsuite>
+    </testsuites>
+
+    <php>
+        <env name="APP_ENV" value="testing"/>
+        <env name="DB_CONNECTION" value="sqlite"/>
+        <env name="DB_DATABASE" value="/home/miguelsapalo/mscatalog/database/database_test.sqlite"/>
+        <env name="CACHE_DRIVER" value="array"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <env name="QUEUE_CONNECTION" value="sync"/>
+
+        <env name="JWT_SECRET" value="change_me_to_a_strong_secret_change_me_to_a_strong_secret_2026_03_18"/>
+        <env name="JWT_TTL" value="60"/>
+        <env name="JWT_BLACKLIST_ENABLED" value="false"/>
+        <env name="SEED_ADMIN_EMAIL" value="admin@example.com"/>
+        <env name="SEED_ADMIN_PASSWORD" value="admin12345"/>
+    </php>
+</phpunit>
+
